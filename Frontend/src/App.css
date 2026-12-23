@@ -696,32 +696,96 @@
   white-space: nowrap;
 }
 
-/* Asymmetric Editorial Hero */
+/* Editorial Hero with Right-Side Doctor Consultation Background */
 .figma-hero {
   position: relative;
-  display: grid;
-  grid-template-columns: 1fr;
+  display: flex;
   align-items: center;
-  gap: 24px;
   overflow: hidden;
   border-radius: 28px;
   border: 1px solid #e2e8f0;
-  background: linear-gradient(135deg, #ffffff 0%, #f4fbf8 60%, #eef7fb 100%);
+  background-color: #ffffff;
   padding: 28px 24px;
   box-shadow: var(--specular-top), var(--shadow-md);
 }
 
-@media (min-width: 860px) {
+@media (min-width: 768px) {
   .figma-hero {
-    grid-template-columns: 1.15fr 0.85fr;
+    min-height: 368px;
     padding: 40px 44px;
-    gap: 32px;
+  }
+}
+
+.figma-hero-bg-img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 70% 20%;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+@media (min-width: 768px) {
+  .figma-hero-bg-img {
+    width: 64%;
+    object-position: 75% 20%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .figma-hero-bg-img {
+    width: 62%;
+    object-position: 75% 20%;
+  }
+}
+
+.figma-hero-bg-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(255, 255, 255, 0.86) 100%
+  );
+}
+
+@media (min-width: 768px) {
+  .figma-hero-bg-overlay {
+    background: linear-gradient(
+      90deg,
+      #ffffff 0%,
+      #ffffff 42%,
+      rgba(255, 255, 255, 0.92) 50%,
+      rgba(255, 255, 255, 0.28) 64%,
+      rgba(255, 255, 255, 0) 76%
+    );
+  }
+}
+
+@media (min-width: 1024px) {
+  .figma-hero-bg-overlay {
+    background: linear-gradient(
+      90deg,
+      #ffffff 0%,
+      #ffffff 39%,
+      rgba(255, 255, 255, 0.9) 46%,
+      rgba(255, 255, 255, 0.22) 58%,
+      rgba(255, 255, 255, 0) 70%
+    );
   }
 }
 
 .figma-hero-body {
   position: relative;
-  z-index: 2;
+  z-index: 10;
+  max-width: 500px;
 }
 
 .figma-hero-eyebrow {
@@ -735,10 +799,10 @@
 
 .figma-hero-title {
   font-family: var(--font-heading);
-  font-size: clamp(2rem, 3.8vw, 2.9rem);
-  font-weight: 800;
-  line-height: 1.12;
-  letter-spacing: -0.03em;
+  font-size: clamp(1.9rem, 3.5vw, 2.65rem);
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
   color: var(--emerald-950);
 }
 
@@ -774,14 +838,8 @@
 
 .figma-hero-secondary {
   min-height: 48px;
-}
-
-.figma-hero-visual {
-  position: relative;
-  z-index: 2;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  background-color: #ffffff;
+  border-color: #cbd5e1;
 }
 
 /* Mode Selector Section */

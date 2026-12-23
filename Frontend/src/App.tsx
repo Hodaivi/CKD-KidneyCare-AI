@@ -4,8 +4,8 @@ import { AuthModal } from './components/auth/AuthModal.tsx'
 import { FigmaIcon, type FigmaIconName } from './components/FigmaIcons.tsx'
 import { HealthChatbot } from './components/HealthChatbot.tsx'
 import { HistoryPanel } from './components/history/HistoryPanel.tsx'
+import heroDoctorImg from './assets/hero-doctor.jpg'
 import { KidneyCareGuide } from './components/KidneyCareGuide.tsx'
-import { BioOrgan3DVisualizer } from './components/spatial/BioOrgan3DVisualizer.tsx'
 import { SpatialCard3D } from './components/spatial/SpatialCard3D.tsx'
 import { useAuth } from './context/authContextValue.ts'
 import { fetchHistory } from './services/ckdApi.ts'
@@ -493,8 +493,16 @@ function App() {
                   )}
                 </div>
 
-                {/* Asymmetric Editorial Hero + BioOrgan3DVisualizer */}
+                {/* Editorial Hero with Right-Side Doctor Consultation Background */}
                 <section className="figma-hero" aria-labelledby="hero-heading" data-enter="">
+                  <img
+                    src={heroDoctorImg}
+                    alt=""
+                    aria-hidden="true"
+                    className="figma-hero-bg-img"
+                  />
+                  <div className="figma-hero-bg-overlay" aria-hidden="true" />
+
                   <div className="figma-hero-body">
                     <div className="figma-hero-eyebrow">
                       HIỂU RÕ HƠN. AN TÂM HƠN.
@@ -526,10 +534,6 @@ function App() {
                         Tìm hiểu 8 chỉ số
                       </button>
                     </div>
-                  </div>
-
-                  <div className="figma-hero-visual" data-enter="delay">
-                    <BioOrgan3DVisualizer variant="hero" />
                   </div>
                 </section>
 

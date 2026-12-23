@@ -1,7 +1,7 @@
 /* ==========================================================================
    CKD Predict AI – Spatial 3D & Editorial Craft Design System
    Palette: Porcelain Tactile (#F6F5F0) & Bio-Emerald (#065F46 / #0D9488)
-   Typography: Bricolage Grotesque (Display) + Be Vietnam Pro (Body) + Space Grotesk (Metrics)
+   Typography: Be Vietnam Pro (Display & Body) + Space Grotesk (Metrics)
    Token Hierarchy: Primitive -> Semantic -> Component
    Compliance: WCAG 2.2 AA, Keyboard Navigation, Reduced Motion, Print A4
    ========================================================================== */
@@ -86,7 +86,7 @@
   --color-info-border: var(--sky-600);
 
   /* Typography */
-  --font-heading: 'Bricolage Grotesque', 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-body: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-metric: 'Space Grotesk', 'Be Vietnam Pro', monospace;
 
@@ -177,8 +177,8 @@ h3 {
   font-family: var(--font-heading);
   color: var(--color-ink);
   margin: 0;
-  line-height: 1.18;
-  letter-spacing: -0.03em;
+  line-height: 1.24;
+  letter-spacing: -0.02em;
   text-wrap: balance;
 }
 
